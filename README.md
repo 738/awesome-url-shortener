@@ -64,6 +64,7 @@ Hosted tools for shortening, branding, and tracking links. Some require an accou
 * [RedirHub](https://www.redirhub.com) - URL shortening and redirect service with custom domains, HTTPS, analytics, and an API.
 * [replug.io](https://replug.io/) - URL shortener with branded links, analytics, and bio pages.
 * [s.ee](https://s.ee) - URL shortener with custom domains and analytics.
+* [Scanstone](https://www.scanstone.ca) - scst.one short links and editable QR codes with click counts; 10 free, no ad or preview page, and redirects keep working if you cancel.
 * [short.io](https://short.io) - URL shortener with custom domains and analytics.
 * [shorten-url.com](https://shorten-url.com) - URL shortening service with multilingual support.
 * [ShortPen](https://shortpen.com) - Link tracking service with short links, QR codes, and conversion analytics.
