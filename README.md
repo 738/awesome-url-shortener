@@ -12,7 +12,7 @@ Use a hosted service to get started, run your own shortener to manage the redire
 
 | Browse | Entries | What you will find |
 | --- | ---: | --- |
-| [Hosted services](#url-shortener-services) | 57 | Services for creating and managing short links without running a server. |
+| [Hosted services](#url-shortener-services) | 58 | Services for creating and managing short links without running a server. |
 | [Self-hosted open source](#self-hosted-open-source-software) | 20 | Source code and tools for running your own shortener. |
 | [Commercial self-hosted software](#commercial-self-hosted-software) | 1 | Paid software you install on your own infrastructure. |
 | [Service history and access problems](#service-history-and-access-problems) | 22 | Archived projects, closed or restricted services, and dated access failures. |
@@ -49,6 +49,7 @@ Hosted tools for shortening, branding, and tracking links. Some require an accou
 * [link2.it](https://link2.it) - URL shortener with custom aliases, passwords, and link expiration.
 * [LinkHuddle](https://linkhuddle.com/) - Huddle multiple links in one link.
 * [Linkly](https://linklyhq.com) - URL shortener with custom domains, QR codes, and location-based redirects.
+* [LinkResan](https://linkresan.ir) - Persian-first URL shortener with smart links, click analytics, bulk link generation, custom domains, QR codes, and link-in-bio pages.
 * [LinkSplit](https://linksplit.io/url-shortener) - URL shortening and traffic splitting service.
 * [Minily](https://minily.org) - URL shortener with analytics and QR codes; custom domains and unlimited links require a paid plan.
 * [mnlc.es](https://misenlac.es) - URL shortener with link-in-bio pages, QR codes, and analytics.
