@@ -66,6 +66,7 @@ Hosted tools for shortening, branding, and tracking links. Some require an accou
 * [s.ee](https://s.ee) - URL shortener with custom domains and analytics.
 * [short.io](https://short.io) - URL shortener with custom domains and analytics.
 * [shorten-url.com](https://shorten-url.com) - URL shortening service with multilingual support.
+* [ShortLink](https://s.fulinlabs.com) - URL shortener with click analytics that separate people from link previews and bots; guest links last 7 days, permanent links and custom aliases need a free Google sign-in, no custom domains.
 * [ShortPen](https://shortpen.com) - Link tracking service with short links, QR codes, and conversion analytics.
 * [shorturl.at](https://www.shorturl.at) - URL shortening service.
 * [SimpleURL](https://www.simpleurl.tech/) - URL shortener with branded links, QR codes, and analytics.
