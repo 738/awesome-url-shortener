@@ -12,7 +12,7 @@ Use a hosted service to get started, run your own shortener to manage the redire
 
 | Browse | Entries | What you will find |
 | --- | ---: | --- |
-| [Hosted services](#url-shortener-services) | 57 | Services for creating and managing short links without running a server. |
+| [Hosted services](#url-shortener-services) | 58 | Services for creating and managing short links without running a server. |
 | [Self-hosted open source](#self-hosted-open-source-software) | 20 | Source code and tools for running your own shortener. |
 | [Commercial self-hosted software](#commercial-self-hosted-software) | 1 | Paid software you install on your own infrastructure. |
 | [Service history and access problems](#service-history-and-access-problems) | 22 | Archived projects, closed or restricted services, and dated access failures. |
@@ -86,6 +86,7 @@ Hosted tools for shortening, branding, and tracking links. Some require an accou
 * [xUrl.app](https://xurl.app) - URL shortening and file sharing service.
 * [yaso.su](https://yaso.su/) - URL shortening service.
 * [yolla.link](https://yolla.link) - URL shortener with analytics and QR code generation.
+* [ZIPN](https://zipn.app/lang.en) - URL shortener with QR codes and link sharing for classroom walls, polls, and other activities.
 * [Zu.lk](https://zu.lk) - URL shortener with analytics, QR codes, and an MCP integration.
 
 ## Self-Hosted Open-Source Software
