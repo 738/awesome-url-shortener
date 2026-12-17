@@ -12,7 +12,7 @@ Use a hosted service to get started, run your own shortener to manage the redire
 
 | Browse | Entries | What you will find |
 | --- | ---: | --- |
-| [Hosted services](#url-shortener-services) | 57 | Services for creating and managing short links without running a server. |
+| [Hosted services](#url-shortener-services) | 58 | Services for creating and managing short links without running a server. |
 | [Self-hosted open source](#self-hosted-open-source-software) | 20 | Source code and tools for running your own shortener. |
 | [Commercial self-hosted software](#commercial-self-hosted-software) | 1 | Paid software you install on your own infrastructure. |
 | [Service history and access problems](#service-history-and-access-problems) | 22 | Archived projects, closed or restricted services, and dated access failures. |
@@ -69,6 +69,7 @@ Hosted tools for shortening, branding, and tracking links. Some require an accou
 * [ShortPen](https://shortpen.com) - Link tracking service with short links, QR codes, and conversion analytics.
 * [shorturl.at](https://www.shorturl.at) - URL shortening service.
 * [SimpleURL](https://www.simpleurl.tech/) - URL shortener with branded links, QR codes, and analytics.
+* [Skyrit Shortlink](https://link.skyrit.cloud/) - URL shortener with editable destinations, dynamic QR codes, and separate click and scan counts.
 * [smallseotools](https://smallseotools.com/url-shortener) - Online URL shortening tool.
 * [sor.bz](https://sor.bz) - Customizable URL shortener powered by PyMD.
 * [spoo.me](https://spoo.me/) - URL shortener with custom links and click analytics.
