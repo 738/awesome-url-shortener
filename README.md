@@ -12,7 +12,7 @@ Use a hosted service to get started, run your own shortener to manage the redire
 
 | Browse | Entries | What you will find |
 | --- | ---: | --- |
-| [Hosted services](#url-shortener-services) | 57 | Services for creating and managing short links without running a server. |
+| [Hosted services](#url-shortener-services) | 58 | Services for creating and managing short links without running a server. |
 | [Self-hosted open source](#self-hosted-open-source-software) | 20 | Source code and tools for running your own shortener. |
 | [Commercial self-hosted software](#commercial-self-hosted-software) | 1 | Paid software you install on your own infrastructure. |
 | [Service history and access problems](#service-history-and-access-problems) | 22 | Archived projects, closed or restricted services, and dated access failures. |
@@ -55,6 +55,7 @@ Hosted tools for shortening, branding, and tracking links. Some require an accou
 * [MyURL](https://myurlsh.de) - URL shortening service with a German-language interface.
 * [name.com](https://www.name.com/branded-url-shortener) - Branded URL shortener powered by BL.INK.
 * [oe.cd](https://oe.cd/) - Only OECD-related URLs can be shortened on this website.
+* [onestore.link](https://onestore.link) - App store link shortener that sends iPhone visitors to the App Store and Android visitors to Google Play; free links are removed after 30 days without a click.
 * [Ow.ly](https://www.hootsuite.com/pages/owly) - Link shortening available within the Hootsuite dashboard.
 * [prettyurl.net](https://prettyurl.net) - URL shortener with custom domains.
 * [Pxl](https://www.pxl.to/) - URL shortener with QR codes, microsites, and retargeting pixels.
