@@ -87,6 +87,7 @@ Hosted tools for shortening, branding, and tracking links. Some require an accou
 * [yaso.su](https://yaso.su/) - URL shortening service.
 * [yolla.link](https://yolla.link) - URL shortener with analytics and QR code generation.
 * [Zu.lk](https://zu.lk) - URL shortener with analytics, QR codes, and an MCP integration.
+* [QR codes and short](https://grain64.com/qrcodesandshort/) - Short links with QR codes; change the destination later and count clicks and scans. Free account.
 
 ## Self-Hosted Open-Source Software
 
