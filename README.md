@@ -48,6 +48,7 @@ Hosted tools for shortening, branding, and tracking links. Some require an accou
 * [LikeDo (formerly wr.do)](https://like.do) - URL shortener with custom aliases, password protection, and analytics.
 * [link2.it](https://link2.it) - URL shortener with custom aliases, passwords, and link expiration.
 * [LinkHuddle](https://linkhuddle.com/) - Huddle multiple links in one link.
+* [Linki](https://linki.ing) - Free URL shortener with no sign-up, custom names, click stats and QR codes.
 * [Linkly](https://linklyhq.com) - URL shortener with custom domains, QR codes, and location-based redirects.
 * [LinkSplit](https://linksplit.io/url-shortener) - URL shortening and traffic splitting service.
 * [Minily](https://minily.org) - URL shortener with analytics and QR codes; custom domains and unlimited links require a paid plan.
