@@ -61,6 +61,7 @@ Hosted tools for shortening, branding, and tracking links. Some require an accou
 * [PyMD](https://py.md) - Community-maintained URL shortener for Python links.
 * [qryptic.io](https://qryptic.io) - Link management service with URL shortening and QR codes.
 * [rebrandly.com](https://rebrandly.com) - Branded URL shortening service.
+* [r1p.si](https://r1p.si) - A simple, free URL shortener with custom aliases, link expiration, and QR code generation.
 * [RedirHub](https://www.redirhub.com) - URL shortening and redirect service with custom domains, HTTPS, analytics, and an API.
 * [replug.io](https://replug.io/) - URL shortener with branded links, analytics, and bio pages.
 * [s.ee](https://s.ee) - URL shortener with custom domains and analytics.
