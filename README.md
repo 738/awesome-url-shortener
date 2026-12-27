@@ -40,7 +40,7 @@ Hosted tools for shortening, branding, and tracking links. Some require an accou
 * [FavURL](https://fav-url.com/) - URL shortener with analytics, QR codes, link collections, and custom domains.
 * [Flyn](https://www.flyn.to) - URL shortener with branded domains, click analytics, QR codes, and deep links; free and paid plans.
 * [han.gl](https://han.gl) - Korean URL shortening service.
-* [humm.to](https://humm.to) - Free link shortener with no signup and optional custom aliases, plus zero-knowledge encrypted pages and post-quantum email.
+* [humm.to](https://humm.to/links) - Free link shortener with optional custom aliases and no click tracking.
 * [is.gd](https://is.gd) - URL shortening service with custom aliases.
 * [kes.im](https://kes.im) - Ad-free URL shortener built on Cloudflare Workers.
 * [kua.lat](https://kua.lat) - URL shortener with branded links, analytics, QR codes, and bio pages.
