@@ -13,7 +13,7 @@ Use a hosted service to get started, run your own shortener to manage the redire
 | Browse | Entries | What you will find |
 | --- | ---: | --- |
 | [Hosted services](#url-shortener-services) | 57 | Services for creating and managing short links without running a server. |
-| [Self-hosted open source](#self-hosted-open-source-software) | 20 | Source code and tools for running your own shortener. |
+| [Self-hosted open source](#self-hosted-open-source-software) | 21 | Source code and tools for running your own shortener. |
 | [Commercial self-hosted software](#commercial-self-hosted-software) | 1 | Paid software you install on your own infrastructure. |
 | [Service history and access problems](#service-history-and-access-problems) | 22 | Archived projects, closed or restricted services, and dated access failures. |
 
@@ -112,6 +112,7 @@ Run the shortener on infrastructure you manage. Follow each project's installati
 * [Tab Share Shortener](https://github.com/kaikayy/tab-share-shortener) - Self-hosted Node.js or Cloudflare Worker shortener with a destination allowlist, link expiration, and optional aggregate analytics.
 * [Twin-Url](https://github.com/vaginessa/Twin-Url) - Self-hosted URL shortener built on Cloudflare Workers and KV.
 * [yourls](https://yourls.org) - Self-hosted URL shortener with an extensible plugin system.
+- [minrl](https://github.com/anxkhn/minrl) - Serverless URL shortener on Cloudflare Workers and KV with custom slugs, QR codes, and live directory management.
 
 ## Commercial Self-Hosted Software
 
